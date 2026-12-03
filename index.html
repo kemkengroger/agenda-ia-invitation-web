@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="agenda-api-base" content="">
+    <title>Invitation à un événement - Agenda IA</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="card" aria-live="polite">
+      <p class="eyebrow">Agenda IA</p>
+      <h1>Invitation à un événement</h1>
+      <p id="status" role="status">Chargement de l'invitation…</p>
+      <section id="event" hidden>
+        <h2 id="title"></h2>
+        <dl>
+          <div><dt>Début</dt><dd id="start"></dd></div>
+          <div><dt>Fin</dt><dd id="end"></dd></div>
+          <div id="location-row" hidden><dt>Lieu</dt><dd id="location"></dd></div>
+          <div><dt>Organisateur</dt><dd id="organizer"></dd></div>
+        </dl>
+        <a id="open-app" class="button" href="#">Ouvrir dans Agenda IA</a>
+      </section>
+    </main>
+    <script src="config.js"></script>
+    <script src="invitation.js"></script>
+  </body>
+</html>
