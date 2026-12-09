@@ -9,6 +9,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 body {
   display: grid;
   min-height: 100vh;
@@ -64,11 +68,30 @@ dd {
 .button {
   display: inline-block;
   padding: 0.8rem 1.1rem;
+  border: 0;
   border-radius: 0.75rem;
   background: #3567d6;
   color: #fff;
+  font: inherit;
   font-weight: 700;
   text-decoration: none;
+  cursor: pointer;
+}
+
+.button.secondary {
+  margin-top: 1rem;
+  border: 1px solid #596579;
+  background: transparent;
+  color: inherit;
+}
+
+.error {
+  color: #9f2d2d;
+  font-weight: 600;
+}
+
+.hint {
+  color: #596579;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -82,7 +105,11 @@ dd {
     background: #1b2232;
   }
 
-  dt {
+  dt, .hint {
     color: #bec7d8;
+  }
+
+  .error {
+    color: #ffb4b4;
   }
 }
